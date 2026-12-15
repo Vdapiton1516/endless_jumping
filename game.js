@@ -39,10 +39,10 @@
       light: {
         text: "#535353",
         textMuted: "#7f7f7f",
-        B: "#2e8b57", // emerald scales
-        D: "#1f4e37", // dark outline / ridge
-        L: "#f4d38c", // warm cream belly & wing membrane
-        F: "#e4572e", // fiery horns & wing tip
+        B: "#f28bb8", // pink scales
+        D: "#8f3d67", // deep rose outline / ridge
+        L: "#ffd6e7", // pale pink belly & wing membrane
+        F: "#ff5d9e", // vivid pink horns & wing tip
         W: "#ffffff", // eye white
         S: "#474a57", // obsidian spire body
         K: "#252730", // obsidian dark edge
@@ -54,10 +54,10 @@
       dark: {
         text: "#f2e5de",
         textMuted: "#b89f96",
-        B: "#43b579",
-        D: "#163526",
-        L: "#ffe29a",
-        F: "#ff784f",
+        B: "#ffb4d1",
+        D: "#74304f",
+        L: "#ffe0ed",
+        F: "#ff78ad",
         W: "#ffffff",
         S: "#7c7280",
         K: "#3a323b",
